@@ -20,8 +20,9 @@ Auto Rename Tag
 ~~~
 ## 网址
 [极客网](https://docs.geeksman.com)
-[菜鸟教程](https://docs.geeksman.com)
-[MDN](https://docs.geeksman.com) 
+[菜鸟教程1](https://www.cainiaojc.com/)
+[菜鸟教程2](https://www.runoob.com/)
+[MDN](https://developer.mozilla.org/zh-CN/) 
 
 
 

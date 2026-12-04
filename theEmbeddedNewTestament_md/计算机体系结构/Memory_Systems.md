@@ -135,8 +135,8 @@ created: 2026-08-27
 ┌─────────────────────────────────────┐
 │         L2 Cache                    │
 ├─────────────────────────────────────┤
-│  Access Time: 10-20 cycles         │
-│  Capacity: 256 KB - 8 MB           │
+│  Access Time: 10-20 cycles          │
+│  Capacity: 256 KB - 8 MB            │
 │  Cost: Medium per byte              │
 │  Power: Medium per access           │
 │  Management: Hardware               │
@@ -148,8 +148,8 @@ created: 2026-08-27
 ┌─────────────────────────────────────┐
 │         L3 Cache                    │
 ├─────────────────────────────────────┤
-│  Access Time: 40-80 cycles         │
-│  Capacity: 8-64 MB                 │
+│  Access Time: 40-80 cycles          │
+│  Capacity: 8-64 MB                  │
 │  Cost: Lower per byte               │
 │  Power: Higher per access           │
 │  Management: Hardware               │
@@ -161,8 +161,8 @@ created: 2026-08-27
 ┌─────────────────────────────────────┐
 │         Main Memory                 │
 ├─────────────────────────────────────┤
-│  Access Time: 100-300 cycles       │
-│  Capacity: 1-128 GB                │
+│  Access Time: 100-300 cycles        │
+│  Capacity: 1-128 GB                 │
 │  Cost: Low per byte                 │
 │  Power: High per access             │
 │  Management: OS                     │
@@ -175,7 +175,7 @@ created: 2026-08-27
 │         Storage                     │
 ├─────────────────────────────────────┤
 │  Access Time: Millions of cycles    │
-│  Capacity: 100 GB - 10 TB          │
+│  Capacity: 100 GB - 10 TB           │
 │  Cost: Lowest per byte              │
 │  Power: Highest per access          │
 │  Management: File System            │

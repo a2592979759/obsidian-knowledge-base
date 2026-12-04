@@ -147,6 +147,10 @@ git checkout feature/xxx
 git stash pop
 ```
 
+## 十、垃圾回收
+~~~
+'git gc' 这会触发垃圾回收，Git 会尝试重新打包并清理无用文件。如果之前删除失败的文件不再被引用，`git gc` 可能会成功处理它们。
+~~~
 ## 三条铁律
 1. `push --force` 别用，除非你完全清楚后果
 2. `reset --hard` 之前看一眼 `git status`
